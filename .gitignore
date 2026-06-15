@@ -1,0 +1,37 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+env/
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# PyInstaller generated files
+*.manifest
+*.spec.log
+
+# Local tool settings
+.claude/
+.codex/
+.agents/
+CLAUDE.md
+
+# Runtime/output data
+sortie/
+*.log
+
+# Excel business/input/output data
+sources/
+modele/
+*.xlsx
+*.xls
+*.xlsm
+
+# Keep project docs and dependency metadata tracked
+!README.md
+!requirements.txt
